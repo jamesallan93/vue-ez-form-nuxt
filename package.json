@@ -1,8 +1,11 @@
 {
   "name": "@vue-ez-form/nuxt",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Nuxt module for vue-ez-form",
-  "repository": "jamesallan93/vue-ez-form-nuxt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jamesallan93/vue-ez-form-nuxt.git"
+  },
   "license": "MIT",
   "type": "module",
   "exports": {
@@ -31,7 +34,7 @@
   },
   "dependencies": {
     "@nuxt/kit": "^4.7.0",
-    "vue-ez-form": "^0.0.4"
+    "vue-ez-form": "^0.0.6"
   },
   "devDependencies": {
     "@nuxt/devtools": "^3.4.2",

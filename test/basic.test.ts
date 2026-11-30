@@ -13,5 +13,8 @@ describe('ssr', async () => {
     // from the global config installed by the module's plugin.
     expect(html).toContain('Full name')
     expect(html).toContain('placeholder="Ada Lovelace"')
+    // vue-ez-form passes the field's path as `name` and an SSR-stable `id`.
+    expect(html).toContain('name="name"')
+    expect(html).toMatch(/<label for="([^"]+-name)"[\s\S]*<input id="\1"/)
   })
 })
