@@ -5,11 +5,16 @@
 [![License][license-src]][license-href]
 [![Nuxt][nuxt-src]][nuxt-href]
 
-The official Nuxt module for [vue-ez-form](https://vue-ez-form.pages.dev), the
-validator-agnostic, component-agnostic Vue 3 form engine.
+The official Nuxt module for [vue-ez-form](https://github.com/jamesallan93/vue-ez-form),
+the validator-agnostic, component-agnostic Vue 3 form engine. This module is a thin
+wrapper: the form engine itself lives in vue-ez-form, so bugs and feature requests for
+forms belong there.
 
 <!-- - [🏀 Online playground](https://stackblitz.com/github/jamesallan93/vue-ez-form-nuxt?file=playground%2Fapp.vue) -->
-- [📖 &nbsp;Documentation](https://vue-ez-form.pages.dev)
+- [📖 &nbsp;Nuxt guide](https://vue-ez-form.pages.dev/guide/nuxt.html)
+- [📖 &nbsp;Full documentation](https://vue-ez-form.pages.dev)
+- [🧩 &nbsp;vue-ez-form on GitHub](https://github.com/jamesallan93/vue-ez-form)
+- [📦 &nbsp;vue-ez-form on npm](https://www.npmjs.com/package/vue-ez-form)
 
 ## Features
 
