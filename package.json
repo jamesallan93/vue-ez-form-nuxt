@@ -1,6 +1,6 @@
 {
   "name": "@vue-ez-form/nuxt",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Nuxt module for vue-ez-form",
   "repository": {
     "type": "git",
