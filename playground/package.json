@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "name": "vue-ez-form-nuxt-playground",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "nuxt": "^4.7.0",
+    "@vue-ez-form/nuxt": "file:.."
+  }
+}
