@@ -52,3 +52,6 @@ coverage
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Tool folders kept out of the public repo
+.github
